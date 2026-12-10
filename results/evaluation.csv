@@ -1,0 +1,6 @@
+model,accuracy,macro_precision,macro_recall,macro_f1,n_test_tweets
+Twitter-RoBERTa,0.722,0.719,0.735,0.724,12284
+Logistic Regression,0.591,0.582,0.599,0.588,12284
+Naive Bayes,0.578,0.578,0.562,0.557,12284
+Random Forest,0.581,0.579,0.541,0.549,12284
+K-Means,0.336,0.248,0.364,0.265,12284

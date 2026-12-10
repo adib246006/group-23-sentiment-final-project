@@ -1,0 +1,11 @@
+transformers
+datasets
+scikit-learn
+seaborn
+scipy
+tqdm
+vaderSentiment
+torch
+pandas
+numpy
+matplotlib

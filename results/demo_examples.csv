@@ -1,0 +1,6 @@
+scenario,demo_input,roberta,logistic_regression,roberta_confidence,interpretation
+Sad question,you are sad?,negative,negative,0.714,Both models detected negative sentiment.
+Sarcasm,The train was 40 minutes late again. Great. Just great.,positive,positive,0.50,Both missed the negative intent.
+Factual statement,The meeting is at 3pm tomorrow in room 204.,neutral,neutral,0.93,Both treated the statement as neutral.
+Negation,"not bad at all, honestly better than I expected",positive,negative,0.96,RoBERTa handled the positive meaning of the negation in this example.
+Emojis,I can't believe how good this concert was 😭😭,positive,positive,0.99,Both models detected praise despite the crying emojis.
